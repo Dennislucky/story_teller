@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pypdf2
+python-docx
+langchain
+langchain-openai
+faiss-cpu
+python-dotenv
